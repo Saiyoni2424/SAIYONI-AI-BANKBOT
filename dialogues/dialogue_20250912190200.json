@@ -1,0 +1,72 @@
+[
+  {
+    "sender": "user",
+    "text": "check my balance",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Your current account balance is ₹10,000.",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "check my balance",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "[Intent: check_balance] Your current account balance is ₹10,000.",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "check my balance",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "[Intent: check_balance] Your current account balance is ₹10,000.",
+    "intent": "check_balance"
+  },
+  {
+    "sender": "user",
+    "text": "card",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "[Intent: lost_card] Could you please specify if it is a credit card or debit card?",
+    "intent": "lost_card"
+  },
+  {
+    "sender": "user",
+    "text": "credit",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "[Intent: lost_card] Your credit card has been blocked. Please contact customer service for a replacement.",
+    "intent": "lost_card"
+  },
+  {
+    "sender": "user",
+    "text": "netbanking",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "I'm here to help with any banking questions—accounts, cards, loans, transactions, or digital banking. Could you please clarify your query or let me know what banking topic you'd like to discuss? 😊",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "loans",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "[Intent: get_interest_rate] The current interest rate is 7.5% per annum.",
+    "intent": "get_interest_rate"
+  }
+]

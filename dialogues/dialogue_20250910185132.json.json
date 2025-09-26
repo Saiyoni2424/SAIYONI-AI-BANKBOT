@@ -1,0 +1,12 @@
+[
+  {
+    "sender": "user",
+    "text": "hello",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "I'm sorry to hear that you're facing difficulties with your loan payment and would like to cancel it. I understand that financial situations can change, and I'm here to assist you. To cancel your loan, please follow these steps:\n\n1. Contact our customer support team at {{Customer Support Phone Number}} during {{Customer Support Working Hours}} or reach out to them through the Live Chat feature on our website at {{Company Website URL}}.\n2. Inform them about your intention to cancel the loan and provide them with your loan details, such as the loan account number or any other unique identifiers.\n3. Our dedicated support team will guide you through the cancellation process, explain any potential implications, and answer any questions or concerns you may have.\n4. Please keep in mind that canceling a loan may have financial consequences, such as penalties or interest fees. Our team will provide you with all the necessary information regarding these aspects.\n\nIf you have any other questions or need further assistance, feel free to let me know.",
+    "intent": "bank_info"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "sender": "user",
+    "text": "card",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Could you please specify if it is a credit card or debit card?",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "credit",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Your credit card has been blocked. Please contact customer service for a replacement.",
+    "intent": "bank_csv"
+  }
+]

@@ -1,0 +1,11 @@
+sender,text,intent
+user,Hello,hello
+bot,Hi there! How can I help you?,greeting
+user,What is my balance?,balance_query
+bot,Your balance is ₹1,23,456.78,balance_info
+user,HI,
+bot,I received: HI,
+user,What is IMPS?,
+bot,IMPS (Immediate Payment Service) enables instant money transfer through mobile or online banking 24x7.,bank_info
+user,BANK_INFO,
+bot,"Sorry, I don't have an answer for that.",fallback

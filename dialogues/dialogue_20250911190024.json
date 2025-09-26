@@ -1,0 +1,82 @@
+[
+  {
+    "sender": "user",
+    "text": "hey",
+    "intent": ""
+  },
+  {
+    "sender": "user",
+    "text": "hey",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Sorry, I can only answer banking-related questions.",
+    "intent": "ai_bank"
+  },
+  {
+    "sender": "bot",
+    "text": "Sorry, I can only answer banking-related questions.",
+    "intent": "ai_bank"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hwllo",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hello",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "check balance",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "I want to check my account balance on 01/01/2023",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "yes",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "I want to check my account balance for yesterday",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "heyy",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hey",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "card",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Your card has been blocked. Please contact customer service for a replacement.",
+    "intent": "bank_csv"
+  }
+]

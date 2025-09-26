@@ -1,0 +1,32 @@
+[
+  {
+    "sender": "user",
+    "text": "hey",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "I'm here to help with any banking questions—accounts, cards, loans, transactions, or digital banking. Could you please clarify your query or let me know what banking topic you'd like to discuss? 😊",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "card",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "I'm here to help with any banking questions—accounts, cards, loans, transactions, or digital banking. Could you please clarify your query or let me know what banking topic you'd like to discuss? 😊",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "check my balance",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "I'm here to help with any banking questions—accounts, cards, loans, transactions, or digital banking. Could you please clarify your query or let me know what banking topic you'd like to discuss? 😊",
+    "intent": "bank_csv"
+  }
+]

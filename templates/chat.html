@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BankBot Chat</title>
+  <style>
+    html, body {
+      height: 100vh;
+      overflow: hidden;
+    }
+    body {
+      background: #f7f7fa;
+      font-family: 'Inter', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      height: 100vh;
+      overflow: hidden;
+    }
+    .chat-container {
+      background: #fff;
+      max-width: 700px;
+      width: 100%;
+      margin: 3.5rem auto 0 auto;
+      border-radius: 1.5rem;
+      box-shadow: 0 8px 32px rgba(9,132,227,0.10);
+      display: flex;
+      flex-direction: column;
+      min-height: 70vh;
+      position: relative;
+      height: 80vh;
+      max-height: 90vh;
+    }
+    .messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 2rem 1.5rem 1rem 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+      scroll-behavior: smooth;
+      height: 100%;
+      min-height: 0;
+    }
+    .bubble {
+      max-width: 75%;
+      padding: 1rem 1.3rem;
+      border-radius: 1.2rem;
+      box-shadow: 0 2px 12px rgba(9,132,227,0.04);
+      font-size: 1.08rem;
+      word-break: break-word;
+      position: relative;
+      margin-bottom: 0.2rem;
+    }
+    .bubble.user {
+      align-self: flex-end;
+      background: #e3f0ff;
+      color: #0984e3;
+      border-bottom-right-radius: 0.3rem;
+      text-align: right;
+    }
+    .bubble.bot {
+      align-self: flex-start;
+      background: #fff;
+      color: #222;
+      border: 1px solid #e3f6f5;
+      border-bottom-left-radius: 0.3rem;
+      text-align: left;
+    }
+    .intent {
+      font-size: 0.92rem;
+      color: #636e72;
+      font-style: italic;
+      margin-top: 0.2rem;
+      margin-left: 0.2rem;
+    }
+    .input-row {
+      position: sticky;
+      bottom: 0;
+      background: #fff;
+      border-top: 1px solid #e3f6f5;
+      padding: 1.1rem 1.5rem;
+      display: flex;
+      gap: 0.7rem;
+      align-items: center;
+      border-radius: 0 0 1.5rem 1.5rem;
+      box-shadow: 0 -2px 12px rgba(9,132,227,0.04);
+    }
+    .input-row input[type="text"] {
+      flex: 1;
+      padding: 0.9em 1.2em;
+      border-radius: 1.2em;
+      border: 1px solid #e3f6f5;
+      font-size: 1.08rem;
+      background: #fafdff;
+      outline: none;
+    }
+    .input-row button {
+      background: #0984e3;
+      color: #fff;
+      border: none;
+      border-radius: 2em;
+      padding: 0.9em 2.2em;
+      font-size: 1.08rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .input-row button:hover {
+      background: #00b894;
+    }
+    .sidebar-chat-link {
+      padding: 0.7em 1em;
+      border-radius: 1em;
+      text-decoration: none;
+      color: #0984e3;
+      font-weight: 600;
+      transition: background 0.2s, color 0.2s;
+      display: block;
+    }
+    .sidebar-chat-link.active {
+      background: linear-gradient(90deg,#00b894 0%,#0984e3 100%);
+      color: #fff;
+    }
+    .new-chat-btn {
+      background: linear-gradient(90deg,#00b894 0%,#0984e3 100%);
+      color: #fff;
+      border: none;
+      border-radius: 1em;
+      padding: 0.4em 1.1em;
+      font-size: 1.02rem;
+      font-weight: 600;
+      text-decoration: none;
+      margin-left: 0.5em;
+      transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+      box-shadow: 0 2px 8px rgba(9,132,227,0.08);
+      cursor: pointer;
+      display: inline-block;
+    }
+    .new-chat-btn:hover {
+      background: linear-gradient(90deg,#0984e3 0%,#00b894 100%);
+      color: #fff;
+    }
+    .delete-chat-btn {
+      background: none;
+      border: none;
+      color: #d63031;
+      font-size: 1.1rem;
+      cursor: pointer;
+      border-radius: 0.5em;
+      padding: 0.2em 0.5em;
+      transition: background 0.2s;
+    }
+    .delete-chat-btn:hover {
+      background: #ffeaea;
+    }
+    @media (max-width: 800px) {
+      .chat-container { max-width: 99vw; border-radius: 0.7rem; }
+      .messages { padding: 1.2rem 0.5rem 0.7rem 0.5rem; }
+      .input-row { padding: 0.7rem 0.5rem; border-radius: 0 0 0.7rem 0.7rem; }
+    }
+  </style>
+</head>
+<body>
+  <div style="display:flex; height:100vh; width:100vw;">
+    <aside style="width:240px; background:#f4faff; border-radius:1.5rem 0 0 1.5rem; box-shadow:2px 0 24px rgba(9,132,227,0.07); padding:2rem 1rem 2rem 1rem; display:flex; flex-direction:column; gap:1.5rem; min-width:180px; max-width:300px;">
+      <div style="font-size:1.15rem; font-weight:700; color:#0984e3; margin-bottom:1.2rem; display:flex; align-items:center; justify-content:space-between; gap:0.5rem;">
+        <span>Previous Chats</span>
+        <a href="/" class="new-chat-btn" title="Start a new chat">+ New Chat</a>
+      </div>
+      <nav style="display:flex; flex-direction:column; gap:0.7rem;">
+        {% for chat in chats %}
+          <div style="display:flex; align-items:center; gap:0.5em;">
+            <a href="{{ url_for('chat_history', chat_id=chat.id) }}" class="sidebar-chat-link{% if chat.id==active_chat %} active{% endif %}">{{ chat.title }}</a>
+            <form method="post" action="{{ url_for('delete_chat', chat_id=chat.id) }}" style="margin:0; padding:0; display:inline;">
+              <button type="submit" class="delete-chat-btn" title="Delete chat" onclick="return confirm('Delete this chat?');">&#128465;</button>
+            </form>
+          </div>
+        {% else %}
+          <span style="color:#636e72; font-size:0.98rem;">No previous chats</span>
+        {% endfor %}
+      </nav>
+    </aside>
+    <div style="flex:1; display:flex; align-items:center; justify-content:center; height:100vh;">
+      <div class="chat-container">
+        <div class="messages" id="messages">
+          {% for msg in messages %}
+            <div class="bubble {{ msg.sender }}">
+              {{ msg.text }}
+            </div>
+            {% if msg.sender == 'bot' and msg.intent %}
+              <div class="intent">Intent: {{ msg.intent }}</div>
+            {% endif %}
+          {% endfor %}
+          {% if typing %}
+            <div class="bubble bot">...</div>
+          {% endif %}
+        </div>
+        <form class="input-row" action="{{ url_for('send') }}" method="post" autocomplete="off">
+          <input type="text" name="message" placeholder="Type your message..." required autofocus autocomplete="off" />
+          <button type="submit">Send</button>
+        </form>
+      </div>
+    </div>
+  </div>
+  <script>
+    // Auto-scroll to bottom on load and when new messages appear
+    const messagesDiv = document.getElementById('messages');
+    function scrollToBottom() {
+      if (messagesDiv) {
+        messagesDiv.scrollTop = messagesDiv.scrollHeight;
+      }
+    }
+    scrollToBottom();
+    // Observe for new messages
+    if (window.MutationObserver && messagesDiv) {
+      const observer = new MutationObserver(scrollToBottom);
+      observer.observe(messagesDiv, { childList: true, subtree: true });
+    }
+    // Also scroll after form submit (for fast UI)
+    const form = document.querySelector('.input-row');
+    if (form) {
+      form.addEventListener('submit', function() {
+        setTimeout(scrollToBottom, 100);
+      });
+    }
+  </script>
+</body>
+</html>

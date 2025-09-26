@@ -1,0 +1,32 @@
+[
+  {
+    "sender": "user",
+    "text": "check my balance",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "[Intent: check_balance] Your current account balance is ₹10,000.",
+    "intent": "check_balance"
+  },
+  {
+    "sender": "user",
+    "text": "loan",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "[Intent: get_interest_rate] The current interest rate for car loan is 8.5% per annum.",
+    "intent": "get_interest_rate"
+  },
+  {
+    "sender": "user",
+    "text": "card",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "[Intent: lost_card] Could you please specify if it is a credit card or debit card?",
+    "intent": "lost_card"
+  }
+]

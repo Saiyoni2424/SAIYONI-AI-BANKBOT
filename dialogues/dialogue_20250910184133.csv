@@ -1,0 +1,28 @@
+sender,text,intent
+user,create a strong and unique password. Make sure it includes a combination of letters,
+bot,"I'd be happy to assist you in setting up a password. To get started, please follow these steps:
+
+1. Visit our website at {{Company Website URL}}.
+2. Look for the ""Sign Up"" or ""Create Account"" option.
+3. Click on it and you'll be directed to the account creation page.
+4. Fill in the required personal information, such as your {{Name}} and {{Email Address}}.
+5. When prompted, create a strong and unique password. Make sure it includes a combination of letters, numbers, and special characters.
+6. Double-check the password to ensure it's entered correctly.
+7. Click on the ""Submit"" or ""Create Account"" button to finalize the process.
+
+If you encounter any issues or have further questions, feel free to reach out to our customer support team at {{Customer Support Phone Number}} or through the live chat feature on our website. We're here to help you every step of the way!",bank_info
+user,CUSTOMER PHONE NUMBER ?,
+user,HELLO,
+bot,"I sincerely apologize for any frustration or inconvenience you may have experienced while trying to reach our customer service team. I'm here to help you with sending an email to our customer support. Here's a step-by-step guide on how to do it:
+
+1. Compose a new email in your preferred email client or provider.
+2. Enter our customer support email address: support@company.com.
+3. In the subject line, briefly summarize the reason for your inquiry or concern.
+4. Begin your email with a polite greeting, such as ""Dear Customer Support Team"" or ""Hello.""
+5. Clearly explain your issue, providing as much specific information as possible. The more details you provide, the better our team can assist you.
+6. Remain calm and respectful throughout your email, as our customer support team is dedicated to providing the best assistance possible.
+7. If applicable, attach any relevant documents, screenshots, or order information that may assist in addressing your concern.
+8. Double-check the email for any errors or missing information.
+9. Click ""Send"" to deliver your email to our customer support team.
+
+Rest assured that our customer support team will review your email promptly and provide the necessary assistance. If you require further clarification or have any additional questions, please don't hesitate to reach out. We're here to ensure your satisfaction.",bank_info

@@ -1,0 +1,442 @@
+[
+  {
+    "sender": "user",
+    "text": "hey",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hey",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "card",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "card",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi'",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  }
+]

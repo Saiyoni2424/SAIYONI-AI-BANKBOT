@@ -1,0 +1,162 @@
+[
+  {
+    "sender": "user",
+    "text": "hi\\",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "card",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "I have lost my card",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "card",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "I have lost my card",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "card\\",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "I'm here to help with any banking questions—accounts, cards, loans, transactions, or digital banking. Could you please clarify your query or let me know what banking topic you'd like to discuss? 😊",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "card",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "I have lost my card",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "card",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "I have lost my card",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "i have lost my card",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "[Intent: card_query] Could you please specify if it is a credit card or debit card?",
+    "intent": "card_query"
+  },
+  {
+    "sender": "user",
+    "text": "credit card",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "I have lost my credit card",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "card",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "I have lost my card",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "card",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "I have lost my card",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hey",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hey",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "card",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "card",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "hello",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hello",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "card",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "card",
+    "intent": "bank_csv"
+  }
+]

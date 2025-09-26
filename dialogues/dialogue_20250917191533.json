@@ -1,0 +1,32 @@
+[
+  {
+    "sender": "user",
+    "text": "hey",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hey",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "i have lost my card",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "[Intent: lost_card] Could you please specify if it is a credit card or debit card?",
+    "intent": "lost_card"
+  },
+  {
+    "sender": "user",
+    "text": "credit card",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "[Intent: lost_card] Your credit card has been blocked. Please contact customer service for a replacement.",
+    "intent": "lost_card"
+  }
+]

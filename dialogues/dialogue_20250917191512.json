@@ -1,0 +1,22 @@
+[
+  {
+    "sender": "user",
+    "text": "hi",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Hi",
+    "intent": "bank_csv"
+  },
+  {
+    "sender": "user",
+    "text": "card",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "[Intent: lost_card] Could you please specify if it is a credit card or debit card?",
+    "intent": "lost_card"
+  }
+]

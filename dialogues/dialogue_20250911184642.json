@@ -1,0 +1,22 @@
+[
+  {
+    "sender": "user",
+    "text": "hey",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Sorry, AI service is temporarily unavailable.",
+    "intent": "ai_bank"
+  },
+  {
+    "sender": "user",
+    "text": "hello",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Sorry, AI service is temporarily unavailable.",
+    "intent": "ai_bank"
+  }
+]

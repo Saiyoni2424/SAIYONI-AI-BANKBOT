@@ -1,0 +1,32 @@
+[
+  {
+    "sender": "user",
+    "text": "HEY",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Our apologies for any inconvenience you may be experiencing, but I'm unable to assist with retrieving a MasterCard from an ATM. As a text-based AI, I'm limited in my capabilities and can only provide general information and guidance. I recommend contacting your bank or financial institution directly for assistance with retrieving a swallowed card from an ATM. They will be able to provide you with the specific instructions and support you need to retrieve your card safely.",
+    "intent": "bank_info"
+  },
+  {
+    "sender": "user",
+    "text": "HEY",
+    "intent": ""
+  },
+  {
+    "sender": "user",
+    "text": "HEY",
+    "intent": ""
+  },
+  {
+    "sender": "bot",
+    "text": "Our apologies for any inconvenience you may be experiencing, but I'm unable to assist with retrieving a MasterCard from an ATM. As a text-based AI, I'm limited in my capabilities and can only provide general information and guidance. I recommend contacting your bank or financial institution directly for assistance with retrieving a swallowed card from an ATM. They will be able to provide you with the specific instructions and support you need to retrieve your card safely.",
+    "intent": "bank_info"
+  },
+  {
+    "sender": "bot",
+    "text": "Our apologies for any inconvenience you may be experiencing, but I'm unable to assist with retrieving a MasterCard from an ATM. As a text-based AI, I'm limited in my capabilities and can only provide general information and guidance. I recommend contacting your bank or financial institution directly for assistance with retrieving a swallowed card from an ATM. They will be able to provide you with the specific instructions and support you need to retrieve your card safely.",
+    "intent": "bank_info"
+  }
+]

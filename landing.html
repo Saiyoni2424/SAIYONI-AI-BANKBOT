@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BANK-BOT | AI Banking. Smarter. Faster. Safer.</title>
+  <meta name="description" content="Modern, minimal, and professional AI-powered banking portal landing page.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="landing.css">
+  <style>
+    body, html { margin: 0; padding: 0; font-family: 'Inter', Arial, sans-serif; background: #fafdff; color: #222; }
+  .parallax-bg { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: -1; background: url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1500&q=80') center/cover no-repeat; transform: translateZ(0); will-change: transform; transition: filter 0.3s; filter: brightness(0.85); }
+    .section { max-width: 1100px; margin: 0 auto; padding: 5rem 1.5rem; }
+    .hero { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 90vh; text-align: center; position: relative; }
+    .hero h1 { font-size: 2.8rem; font-weight: 700; margin-bottom: 1.2rem; letter-spacing: 0.01em; }
+    .hero p { font-size: 1.3rem; color: #3a6ea5; margin-bottom: 2.2rem; }
+    .cta-btn { background: linear-gradient(90deg, #00b894 0%, #0984e3 100%); color: #fff; border: none; border-radius: 2em; font-size: 1.1rem; font-weight: 600; padding: 1em 2.5em; box-shadow: 0 2px 12px rgba(0,0,0,0.08); cursor: pointer; transition: background 0.3s, transform 0.2s; }
+    .cta-btn:hover { background: linear-gradient(90deg, #0984e3 0%, #00b894 100%); transform: translateY(-2px) scale(1.04); }
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2.5rem;
+      justify-content: center;
+      margin-top: 2.5rem;
+      background: linear-gradient(120deg, #e3f6f5 0%, #fafdff 100%);
+      border-radius: 2rem;
+      box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+      padding: 3.5rem 1.5rem 3.5rem 1.5rem;
+    }
+    .feature-card {
+      background: #fff;
+      border-radius: 1.5rem;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+      padding: 2.5rem 2rem;
+      min-width: 240px;
+      max-width: 340px;
+      flex: 1 1 240px;
+      margin: 0.5rem;
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 0.7s, transform 0.7s, box-shadow 0.3s, transform 0.3s;
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      cursor: pointer;
+      border: 1.5px solid #e3f6f5;
+      position: relative;
+      overflow: hidden;
+    }
+    .feature-card.visible {
+      opacity: 1;
+      transform: none;
+    }
+    .feature-card:hover, .feature-card:focus {
+      box-shadow: 0 8px 32px rgba(9,132,227,0.13), 0 2px 8px rgba(0,0,0,0.04);
+      transform: translateY(-8px) scale(1.03);
+      border-color: #00b894;
+      z-index: 2;
+    }
+    .feature-card h3 {
+      color: #0984e3;
+      margin-bottom: 1rem;
+      font-size: 1.25rem;
+      font-weight: 700;
+    }
+    .feature-card p {
+      color: #3a6ea5;
+      font-size: 1.05rem;
+      margin-bottom: 1.2rem;
+    }
+    .feature-card span {
+      margin-top: auto;
+      color: #00b894;
+      font-weight: 600;
+      font-size: 1rem;
+      letter-spacing: 0.01em;
+      transition: color 0.2s;
+    }
+    .feature-card:hover span {
+      color: #0984e3;
+      text-decoration: underline;
+    }
+    .about {
+      background: url('https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=1500&q=80') center/cover fixed no-repeat;
+      color: #fff;
+      border-radius: 1.5rem;
+      box-shadow: 0 4px 32px 0 rgba(31, 38, 135, 0.13);
+      margin: 4rem 0;
+      padding: 4rem 2rem;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .about h2 { color: #00b894; }
+    .testimonials {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2.5rem;
+      margin: 4rem 0;
+      text-align: center;
+    }
+    .testimonial {
+      background: #fff;
+      border-radius: 1.2rem;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+      padding: 2rem 1.5rem;
+      max-width: 500px;
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 0.7s, transform 0.7s;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .testimonial.visible {
+      opacity: 1;
+      transform: none;
+    }
+    .testimonial p {
+      font-style: italic;
+      color: #3a6ea5;
+      text-align: center;
+    }
+    .testimonial span {
+      display: block;
+      margin-top: 1rem;
+      color: #0984e3;
+      font-weight: 600;
+      text-align: center;
+    }
+    .cta-section { text-align: center; margin: 4rem 0; }
+    .footer { background: #fafdff; color: #3a6ea5; text-align: center; padding: 2rem 0 1rem 0; font-size: 1rem; letter-spacing: 0.03em; border-top: 1px solid #e3f6f5; }
+    .footer nav { margin-bottom: 0.5rem; }
+    .footer a { color: #0984e3; margin: 0 1rem; text-decoration: none; font-weight: 500; }
+    .footer a:hover { text-decoration: underline; }
+    @media (max-width: 900px) {
+      .features { flex-direction: column; gap: 1.5rem; }
+      .about { padding: 2.5rem 1rem; }
+    }
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 2rem; }
+      .section { padding: 2.5rem 0.5rem; }
+      .about { padding: 1.5rem 0.5rem; }
+    }
+    .login-signup-section {
+      background: linear-gradient(120deg, #e3f6f5 0%, #fafdff 100%);
+      min-height: 70vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 5rem 1.5rem;
+    }
+    .login-signup-container {
+      background: #fff;
+      border-radius: 1.5rem;
+      box-shadow: 0 4px 32px 0 rgba(31, 38, 135, 0.10);
+      padding: 2.5rem 2rem 2rem 2rem;
+      max-width: 370px;
+      width: 100%;
+      text-align: center;
+      position: relative;
+    }
+    .login-signup-tabs {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 2rem;
+      gap: 1rem;
+    }
+    .tab-btn {
+      background: #e3f6f5;
+      border: none;
+      border-radius: 2em;
+      padding: 0.7em 2em;
+      font-size: 1rem;
+      font-weight: 600;
+      color: #0984e3;
+      cursor: pointer;
+      transition: background 0.3s, color 0.3s;
+      outline: none;
+    }
+    .tab-btn.active, .tab-btn:focus {
+      background: linear-gradient(90deg, #00b894 0%, #0984e3 100%);
+      color: #fff;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+    .login-signup-forms form {
+      display: none;
+      flex-direction: column;
+      gap: 1.2rem;
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.5s, transform 0.5s;
+    }
+    .login-signup-forms .form-visible {
+      display: flex;
+      opacity: 1;
+      transform: none;
+      animation: fadeInSlide 0.6s;
+    }
+    @keyframes fadeInSlide {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: none; }
+    }
+    .login-signup-forms input {
+      padding: 0.9em 1.2em;
+      border-radius: 1.2em;
+      border: 1px solid #e3f6f5;
+      font-size: 1rem;
+      margin-bottom: 0.5rem;
+      background: #fafdff;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.03);
+      outline: none;
+      transition: border 0.2s;
+    }
+    .login-signup-forms input:focus {
+      border: 1.5px solid #0984e3;
+    }
+    .login-signup-forms button[type="submit"] {
+      margin-top: 1rem;
+    }
+    @media (max-width: 600px) {
+      .login-signup-container { padding: 1.2rem 0.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="parallax-bg" id="parallax-bg"></div>
+  <main>
+    <section class="section hero">
+      <h1 style="text-align:center;">AI Banking. Smarter. Faster. Safer.</h1>
+      <p style="text-align:center;">Experience the next level of banking with intelligent automation and security.</p>
+      <button class="cta-btn" onclick="document.getElementById('login-signup').scrollIntoView({ behavior: 'smooth' });">Get Started</button>
+    </section>
+    <section class="section features" id="features">
+      <a class="feature-card" href="feature-ai-insights.html" target="_blank">
+        <h3>AI-Driven Insights</h3>
+        <p>Unlock deep, actionable analytics powered by advanced AI. Get tailored financial strategies, spending trends, and predictive recommendations to maximize your wealth and financial health.</p>
+        <span style="color:#0984e3;font-weight:600;">Learn more →</span>
+      </a>
+      <a class="feature-card" href="feature-secure-transactions.html" target="_blank">
+        <h3>Secure Transactions</h3>
+        <p>Experience next-generation security with end-to-end encryption, biometric authentication, and real-time fraud monitoring. Your privacy and funds are always protected.</p>
+        <span style="color:#0984e3;font-weight:600;">Learn more →</span>
+      </a>
+      <a class="feature-card" href="feature-smart-savings.html" target="_blank">
+        <h3>Smart Savings</h3>
+        <p>Automate your savings and investments with intelligent algorithms. Set goals, track progress, and let our AI optimize your path to financial freedom.</p>
+        <span style="color:#0984e3;font-weight:600;">Learn more →</span>
+      </a>
+      <a class="feature-card" href="feature-247-assistant.html" target="_blank">
+        <h3>24/7 AI Assistant</h3>
+        <p>Get instant support and answers any time, day or night. Our AI assistant is always available to help you manage accounts, answer questions, and provide guidance.</p>
+        <span style="color:#0984e3;font-weight:600;">Learn more →</span>
+      </a>
+    </section>
+    <section class="section testimonials" id="testimonials">
+    </section>
+  <section class="section cta-section">
+  </section>
+
+    <!-- Login/Signup Section -->
+    <section class="section login-signup-section" id="login-signup">
+      <div class="login-signup-container">
+        <div class="login-signup-tabs">
+          <button class="tab-btn active" id="loginTab" onclick="switchTab('login')">Login</button>
+          <button class="tab-btn" id="signupTab" onclick="switchTab('signup')">Sign Up</button>
+        </div>
+        <div class="login-signup-forms">
+          <form class="login-form form-visible" id="loginForm" autocomplete="off">
+            <h3>Login to BANK-BOT</h3>
+            <input type="email" placeholder="Email" required />
+            <input type="password" placeholder="Password" required />
+            <button type="submit" class="cta-btn">Login</button>
+          </form>
+          <form class="signup-form" id="signupForm" autocomplete="off">
+            <h3>Create your account</h3>
+            <input type="text" placeholder="Full Name" required />
+            <input type="email" placeholder="Email" required />
+            <input type="password" placeholder="Password" required />
+            <button type="submit" class="cta-btn">Sign Up</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#about">About</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#">Contact</a>
+    </nav>
+    <div>© 2025 BANK-BOT. All rights reserved.</div>
+  </footer>
+  <script>
+    // Parallax effect for background
+    window.addEventListener('scroll', function() {
+      const scrolled = window.scrollY;
+      document.getElementById('parallax-bg').style.transform = `translateY(${scrolled * 0.4}px)`;
+    });
+
+    // Intersection Observer for scroll-triggered animations
+    function revealOnScroll(selector) {
+      const elements = document.querySelectorAll(selector);
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.15 });
+      elements.forEach(el => observer.observe(el));
+    }
+    revealOnScroll('.feature-card');
+    revealOnScroll('.testimonial');
+
+    // Login/Signup tab switching with animation
+    window.switchTab = function(tab) {
+      const loginTab = document.getElementById('loginTab');
+      const signupTab = document.getElementById('signupTab');
+      const loginForm = document.getElementById('loginForm');
+      const signupForm = document.getElementById('signupForm');
+      if (tab === 'login') {
+        loginTab.classList.add('active');
+        signupTab.classList.remove('active');
+        loginForm.classList.add('form-visible');
+        signupForm.classList.remove('form-visible');
+      } else {
+        signupTab.classList.add('active');
+        loginTab.classList.remove('active');
+        signupForm.classList.add('form-visible');
+        loginForm.classList.remove('form-visible');
+      }
+    }
+
+    // --- Backend Integration ---
+    function showMessage(msg, isError) {
+      let msgBox = document.getElementById('form-message');
+      if (!msgBox) {
+        msgBox = document.createElement('div');
+        msgBox.id = 'form-message';
+        msgBox.style.margin = '1rem 0';
+        msgBox.style.fontWeight = '600';
+        msgBox.style.textAlign = 'center';
+        msgBox.style.color = isError ? '#d63031' : '#00b894';
+        document.querySelector('.login-signup-container').prepend(msgBox);
+      }
+      msgBox.textContent = msg;
+      msgBox.style.color = isError ? '#d63031' : '#00b894';
+    }
+
+    document.getElementById('loginForm').onsubmit = async function(e) {
+      e.preventDefault();
+      const username = this.querySelector('input[type=email]').value;
+      const password = this.querySelector('input[type=password]').value;
+      const res = await fetch('http://localhost:5000/login', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        credentials: 'include',
+        body: JSON.stringify({ username, password })
+      });
+      const data = await res.json();
+      if (res.ok && data.message === 'Login successful') {
+        localStorage.setItem('username', username);
+        window.location.href = 'dashboard.html';
+      } else {
+        showMessage(data.message, true);
+      }
+    };
+
+    document.getElementById('signupForm').onsubmit = async function(e) {
+      e.preventDefault();
+      const inputs = this.querySelectorAll('input');
+      const fullname = inputs[0].value;
+      const username = inputs[1].value;
+      const password = inputs[2].value;
+      const res = await fetch('http://localhost:5000/signup', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        credentials: 'include',
+        body: JSON.stringify({ username, password })
+      });
+      const data = await res.json();
+      if (res.ok) {
+        localStorage.setItem('username', fullname || username);
+      }
+      showMessage(data.message, !res.ok);
+    };
+  </script>
+</body>
+</html>
